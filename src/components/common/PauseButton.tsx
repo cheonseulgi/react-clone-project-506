@@ -6,6 +6,10 @@ type PauseButtonProps = {
  className?: string;
 };
 
+<<<<<<< HEAD
+=======
+
+>>>>>>> c66c50137aa204cb2212175136358179824fc384
 // 크기 sm: 12px, md: 20px, lg: 28px
 const sizeClass = {
  sm: "size-3",
@@ -13,6 +17,10 @@ const sizeClass = {
  lg: "size-7",
 };
 
+<<<<<<< HEAD
+=======
+
+>>>>>>> c66c50137aa204cb2212175136358179824fc384
 function PauseButton({
  size,
  isPlaying,
@@ -45,4 +53,10 @@ function PauseButton({
  );
 }
 
+<<<<<<< HEAD
 export default PauseButton;
+=======
+
+export default PauseButton;
+
+>>>>>>> c66c50137aa204cb2212175136358179824fc384

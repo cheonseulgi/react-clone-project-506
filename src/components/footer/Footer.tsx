@@ -60,7 +60,11 @@ function Footer() {
     <div className="mx-auto max-w-content">
      <a href="#" className="block w-fit">
       <img
+<<<<<<< HEAD
        src="/assets/images/foot_logo_korea_tourism.png"
+=======
+       src="/public/assets/images/foot_logo_korea_tourism.png"
+>>>>>>> c66c50137aa204cb2212175136358179824fc384
        alt="한국관광공"
        className="w-37.5"
       />
