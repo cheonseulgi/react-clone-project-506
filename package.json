@@ -1,3 +1,4 @@
+
 {
   "name": "react-clone-project",
   "private": true,
@@ -13,10 +14,7 @@
     "@tailwindcss/vite": "^4.3.5",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-<<<<<<< HEAD
     "react-router": "^8.5.5",
-=======
->>>>>>> c66c50137aa204cb2212175136358179824fc384
     "swiper": "^14.5.0",
     "tailwindcss": "^4.3.5"
   },
